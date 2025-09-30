@@ -1,0 +1,24 @@
+# motivacao.py
+
+def mensagem_motivacional():
+    mensagem = """
+    💡 MENSAGEM MOTIVACIONAL 💡
+
+    Nunca subestime o poder dos pequenos passos. 
+    Cada linha de código que você escreve te aproxima dos seus objetivos.
+
+    Programar é mais do que digitar comandos — 
+    é transformar ideias em realidade, erros em aprendizado, 
+    e café em soluções criativas ☕💻
+
+    Continue. Mesmo que pareça difícil.
+    Você está evoluindo a cada dia.
+
+    🚀 Vamos juntos construir algo incrível!
+
+    #CódigoComPropósito
+    """
+    print(mensagem)
+
+if __name__ == "__main__":
+    mensagem_motivacional()
